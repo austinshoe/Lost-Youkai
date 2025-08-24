@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/TestScenes/ForestTestScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/TitleScene.unity
+    guid: ecba8de1a1a46a244bffe7275620edc8
+  - enabled: 1
+    path: Assets/Scenes/Tutorial Scene.unity
+    guid: 41a93aea642d0a84f99d155234165fe1
+  - enabled: 1
+    path: Assets/Scenes/GameScene.unity
+    guid: d85cfa57973ed554ca965f3977282349
+  - enabled: 1
+    path: Assets/Scenes/LoseScene.unity
+    guid: cac8900dcf1bf3e408efdd4bc665cbdd
+  - enabled: 1
+    path: Assets/Scenes/AddForestScene.unity
+    guid: 3df69533f892e7f478c3eefe83977be7
+  - enabled: 1
+    path: Assets/Scenes/AddUrbanScene.unity
+    guid: dcc2d541322888c40a8ca2eebcf4ae76
+  - enabled: 1
+    path: Assets/Scenes/AddSeasideScene.unity
+    guid: 43125f82d93114bca9e7bb316f6c6b29
+  - enabled: 1
+    path: Assets/Scenes/AddWaterScene.unity
+    guid: a908c562069f73f478498463f66371b3
+  - enabled: 1
+    path: Assets/Scenes/AddGraveyardScene.unity
+    guid: 4e5b5987c7f96a049917abf92b49e502
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

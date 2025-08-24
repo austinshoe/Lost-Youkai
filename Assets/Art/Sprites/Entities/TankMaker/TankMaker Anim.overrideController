@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TankMaker Anim
+  m_Controller: {fileID: 9100000, guid: 020179b647e05c048ae80a4b1e1f5b94, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d15785c9d491d5949acba6fd12a34c3c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 58bf5f691e96dbf4191d51fee6a4e459, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 28d18c9537762f846adc21d8d64d5834, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c8d482fda6e6aa841874c08540dcb4a9, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 2585da5512bd4584a850f07ab476bed0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c8d482fda6e6aa841874c08540dcb4a9, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a3c94b53e1f1baf4bae2a7350f638c43, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 58bf5f691e96dbf4191d51fee6a4e459, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8c80b157951504b4e97a43b55d812cc6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 58bf5f691e96dbf4191d51fee6a4e459, type: 2}

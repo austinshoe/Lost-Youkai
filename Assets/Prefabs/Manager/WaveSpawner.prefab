@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7748805608464767231
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4033148819976738468}
+  - component: {fileID: 1556668769481103507}
+  m_Layer: 0
+  m_Name: WaveSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4033148819976738468
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7748805608464767231}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1556668769481103507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7748805608464767231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f53127c1dd4faa546ba82391264caa87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ghostPrefab: {fileID: 5464746668302192207, guid: 6468e5c2ac6203545aa15c93998fe4f3, type: 3}
+  obstaclePrefab: {fileID: 3848851888979541383, guid: 7fa24b03362d34a4ebfba3ed7a0645d4, type: 3}
+  ghostBusterPrefab: {fileID: 5630590969040184261, guid: 4ea16e29e70ffc741aa753b3697f834d, type: 3}
+  dronePrefab: {fileID: 7737453328472173267, guid: 5678bb94b4e5ce54d846e4fdf6df0c8c, type: 3}
+  droneMakerPrefab: {fileID: 4994878684566960290, guid: 7ae86c0151e0f0e4f8dadc741f864f21, type: 3}
+  tankPrefab: {fileID: 8687621334097160988, guid: fd622f110a6390748b698c72b3187b1b, type: 3}
+  tankMakerPrefab: {fileID: 3993231545821939024, guid: 1240018b1ea07434f9c38359e2dab45c, type: 3}
+  soldierPrefab: {fileID: 5630590969040184261, guid: 22740fc8b2be79a498a1497faf4df1b2, type: 3}
+  EnemiesRemaining: 0
+  spawnCubeDisplaySize: 0.6
